@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffd5ee;
+    color: #000000;
+    margin: 20px;
+}
+h1 {
+    color: #034d7e;
+    border-bottom: 5px solid #ca5687;
+    padding-bottom: 5px;
+}
+p{
+    line-height: 1.6;
+
+}
